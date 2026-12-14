@@ -1,0 +1,174 @@
+{
+  "equipo_de_medicion": {
+    "plataforma": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "nucleos_logicos": 2,
+    "ram_total_GB": 8.4,
+    "fecha": "2026-12-14 00:55"
+  },
+  "ventanas_prueba": 1440,
+  "modelos": {
+    "audio_cnn_fp32.onnx": {
+      "memoria": {
+        "archivo_KB": 157.8,
+        "ram_sesion_MB": 13.28,
+        "ram_proceso_total_MB": 62.2
+      },
+      "latencia_1_hilo": {
+        "logmel": {
+          "media_ms": 0.44,
+          "p50_ms": 0.413,
+          "p95_ms": 0.667
+        },
+        "modelo": {
+          "media_ms": 0.239,
+          "p50_ms": 0.215,
+          "p95_ms": 0.361
+        },
+        "total": {
+          "media_ms": 0.679,
+          "p50_ms": 0.636,
+          "p95_ms": 0.97
+        }
+      },
+      "exactitud": {
+        "exactitud": 0.9042,
+        "exactitud_balanceada": 0.8758,
+        "F1_macro": 0.7684,
+        "por_clase": {
+          "fondo": {
+            "precision": 0.965,
+            "recall": 0.9209,
+            "F1": 0.9424,
+            "soporte": 1226
+          },
+          "vidrio_roto": {
+            "precision": 0.381,
+            "recall": 0.9412,
+            "F1": 0.5424,
+            "soporte": 17
+          },
+          "ladrido": {
+            "precision": 0.9423,
+            "recall": 0.875,
+            "F1": 0.9074,
+            "soporte": 56
+          },
+          "alarma": {
+            "precision": 0.6136,
+            "recall": 0.766,
+            "F1": 0.6814,
+            "soporte": 141
+          }
+        },
+        "matriz_confusion": [
+          [
+            1129,
+            26,
+            3,
+            68
+          ],
+          [
+            1,
+            16,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            49,
+            0
+          ],
+          [
+            33,
+            0,
+            0,
+            108
+          ]
+        ]
+      }
+    },
+    "audio_cnn_int8.onnx": {
+      "memoria": {
+        "archivo_KB": 54.1,
+        "ram_sesion_MB": 13.17,
+        "ram_proceso_total_MB": 62.1
+      },
+      "latencia_1_hilo": {
+        "logmel": {
+          "media_ms": 0.443,
+          "p50_ms": 0.429,
+          "p95_ms": 0.539
+        },
+        "modelo": {
+          "media_ms": 0.3,
+          "p50_ms": 0.285,
+          "p95_ms": 0.402
+        },
+        "total": {
+          "media_ms": 0.742,
+          "p50_ms": 0.716,
+          "p95_ms": 0.898
+        }
+      },
+      "exactitud": {
+        "exactitud": 0.909,
+        "exactitud_balanceada": 0.8756,
+        "F1_macro": 0.7751,
+        "por_clase": {
+          "fondo": {
+            "precision": 0.9644,
+            "recall": 0.9274,
+            "F1": 0.9455,
+            "soporte": 1226
+          },
+          "vidrio_roto": {
+            "precision": 0.4103,
+            "recall": 0.9412,
+            "F1": 0.5714,
+            "soporte": 17
+          },
+          "ladrido": {
+            "precision": 0.9074,
+            "recall": 0.875,
+            "F1": 0.8909,
+            "soporte": 56
+          },
+          "alarma": {
+            "precision": 0.6369,
+            "recall": 0.7589,
+            "F1": 0.6926,
+            "soporte": 141
+          }
+        },
+        "matriz_confusion": [
+          [
+            1137,
+            23,
+            5,
+            61
+          ],
+          [
+            1,
+            16,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            49,
+            0
+          ],
+          [
+            34,
+            0,
+            0,
+            107
+          ]
+        ]
+      }
+    }
+  },
+  "acuerdo_fp32_int8": 0.9924
+}

@@ -1,0 +1,9 @@
+# Ejecución en el dispositivo (inferencia en el borde)
+onnxruntime>=1.17
+numpy>=1.24
+scipy>=1.10          # remuestreo al leer WAV que no vienen a 16 kHz
+soundfile>=0.12
+psutil>=5.9
+# Opcionales:
+# sounddevice>=0.4   # micrófono real (--mic); en Linux requiere: sudo apt install libportaudio2
+# opencv-python      # solo para generar el video de la demo (--video), además de ffmpeg

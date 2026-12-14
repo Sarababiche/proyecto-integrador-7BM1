@@ -1,0 +1,41 @@
+{
+  "modelo": "audio_cnn_int8.onnx",
+  "audio_procesado_s": 300.0,
+  "tiempo_de_computo_s": 1.25,
+  "factor_tiempo_real": 239.9,
+  "ventanas": 599,
+  "ventanas_inferidas": 445,
+  "ventanas_omitidas_por_silencio": 154,
+  "latencia_logmel_ms_media": 0.441,
+  "latencia_modelo_ms_media": 0.342,
+  "latencia_modelo_ms_p95": 0.483,
+  "memoria_rss_MB": 172.4,
+  "detecciones": 21,
+  "evaluacion_eventos": {
+    "eventos_reales": 27,
+    "detecciones": 21,
+    "aciertos": 16,
+    "duplicados": 1,
+    "falsas_alarmas": 4,
+    "precision_eventos": 0.8,
+    "recall_eventos": 0.593,
+    "F1_eventos": 0.681,
+    "por_clase": {
+      "vidrio_roto": {
+        "reales": 9,
+        "detectados_ok": 3,
+        "falsas_alarmas": 1
+      },
+      "ladrido": {
+        "reales": 9,
+        "detectados_ok": 7,
+        "falsas_alarmas": 1
+      },
+      "alarma": {
+        "reales": 9,
+        "detectados_ok": 6,
+        "falsas_alarmas": 2
+      }
+    }
+  }
+}

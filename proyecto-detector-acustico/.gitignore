@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+models/*_prep.onnx
+# Los .npz se regeneran con prepare_data.py (pesan ~200 MB)
+data/*.npz
+results/*.mp4
