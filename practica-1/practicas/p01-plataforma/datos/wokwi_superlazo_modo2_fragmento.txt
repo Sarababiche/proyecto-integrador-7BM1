@@ -1,0 +1,6 @@
+eraciones/seg=1000 | heap_libre=246128 bytes
+t=13951 ms | iteraciones/seg=1000 | heap_libre=246128 bytes
+t=14951 ms | iteraciones/seg=1000 | heap_libre=246128 bytes
+t=15951 ms | iteraciones/seg=1000 | heap_libre=246128 bytes
+t=16951 ms | iteraciones/seg=1000 | heap_libre=246128 bytes
+t=17951 ms | iteraciones/seg=1000 | heap_libre=246128 bytes

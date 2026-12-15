@@ -1,0 +1,9 @@
+--- PARTE C: BENCHMARK MAC ---
+Configuracion | float32 e int8: ns/MAC y ciclos/MAC
+240 MHz N=1024 | float32   870.36 ns/MAC  208.89 ciclos/MAC | int8  1195.66 ns/MAC  286.96 ciclos/MAC
+160 MHz N=1024 | float32   874.61 ns/MAC  139.94 ciclos/MAC | int8  1198.53 ns/MAC  191.77 ciclos/MAC
+ 80 MHz N=1024 | float32   881.85 ns/MAC   70.55 ciclos/MAC | int8  1211.74 ns/MAC   96.94 ciclos/MAC
+240 MHz N= 256 | float32   875.67 ns/MAC  210.17 ciclos/MAC | int8  1203.24 ns/MAC  288.78 ciclos/MAC
+240 MHz N=4096 | float32   868.15 ns/MAC  208.36 ciclos/MAC | int8  1194.09 ns/MAC  286.58 ciclos/MAC
+Sumideros: 45.589062 / -210367
+En Wokwi, los tiempos son orientativos del simulador.

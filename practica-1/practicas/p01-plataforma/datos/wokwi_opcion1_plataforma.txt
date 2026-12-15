@@ -1,0 +1,12 @@
+--- PARTE A: PLATAFORMA ---
+Chip: ESP32-D0WDQ6-V3 | revision: 300 | nucleos: 2
+CPU: 240 MHz | Flash: 4194304 bytes
+Sketch: 901136 bytes | libre sketch: 0 bytes
+Heap total: 292040 | libre: 246020 | minimo libre: 213948 | bloque maximo: 110580 bytes
+PSRAM total: 0 | libre: 0 bytes
+ESP-IDF/SDK: v5.5.5
+MAC Wi-Fi STA: 00:00:00:00:00:00
+MEMORY_TEST=1; lectura de pesos=0
+const inicializado: ubicacion esperada .flash.rodata
+Confirma las secciones con ELF/MAP/size; no se deducen del monitor serie.
+Anota tambien almacenamiento de programa y memoria dinamica del IDE.
